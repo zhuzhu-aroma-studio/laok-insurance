@@ -1,0 +1,1 @@
+開啟 index.html 即可預覽。將全部檔案上傳同一 GitHub Pages repository 根目錄，啟用 Pages。六宮格分別連結 wealth.html、health.html、retirement.html、policy.html、notes.html、contact.html。config.js 填入正式 LINE 加好友網址。未設定前按鈕顯示提示。正式發布前請確認公司名稱、資格揭露、法遵、隱私告知與內容。網站不儲存或傳送輸入資料。
